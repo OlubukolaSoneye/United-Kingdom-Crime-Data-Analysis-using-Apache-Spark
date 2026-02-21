@@ -36,11 +36,15 @@ Apache Spark SQL
 
 ## 🔍 Key Insights
 1. Crime Distribution - Essex recorded the highest crime volumes and City of London recorded the lowest. Theft-related offences and violence & sexual offences dominate across all regions.
-2. 
-3. Category Patterns - “Unknown” category significant due to structural dataset differences. Drug and weapon offences lowest volume categories.
-4. Seasonal Trends - Crime peaks in Autumn (30.7%) and the Lowest levels were recorded in Winter (22.4%). Supports routine activity theory (lower outdoor activity reduces crime).
-5. Annual Trends - 2024 recorded peak crime levels and 2025 shows decline compared to 2024. Essex consistently highest volume across all years.
-6. Case Outcomes - 79% of cases remain unresolved, this indicates investigative and evidential constraints.
+<img src="Screenshot 2026-02-21 at 13.58.05.png" width="300"/>
+
+2. Seasonal Trends - Crime peaks in Autumn (30.7%) and the Lowest levels were recorded in Winter (22.4%). Supports routine activity theory (lower outdoor activity reduces crime).
+<img src="Screenshot 2026-02-21 at 13.58.35.png" width="300"/>
+
+3. Annual Trends - 2024 recorded peak crime levels and 2025 shows decline compared to 2024. Essex consistently highest volume across all years.
+ <img src="Screenshot 2026-02-21 at 13.58.43.png" width="300"/>
+
+4. Case Outcomes - 79% of cases remain unresolved, this indicates investigative and evidential constraints.
 
 ## 🔍 Limitation
 1. Outcome data is published independently of crime records, limiting direct linkage between offences and resolutions.
