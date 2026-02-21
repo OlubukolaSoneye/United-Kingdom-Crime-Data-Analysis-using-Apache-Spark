@@ -43,9 +43,9 @@ Apache Spark SQL
 
 3. Annual Trends - 2024 recorded peak crime levels and 2025 shows decline compared to 2024. Essex consistently highest volume across all years.
  <img src="Screenshot 2026-02-21 at 13.58.43.png" width="500"/>
-
+ 
 4. Case Outcomes - 79% of cases remain unresolved, this indicates investigative and evidential constraints.
-
+   
 ## 🔍 Limitation
 1. Outcome data is published independently of crime records, limiting direct linkage between offences and resolutions.
 2. Neighbourhood-level analysis was constrained due to missing geographic identifiers in some datasets.
