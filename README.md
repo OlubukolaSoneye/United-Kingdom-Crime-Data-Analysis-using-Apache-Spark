@@ -4,7 +4,7 @@ The project analyses large-scale UK crime data using Apache Spark to identify sp
 ##  📊 The Business
 Public sector organisations rely on crime data to support strategic planning, resource allocation, and trend monitoring. However, UK Police Open Data is published across multiple files, time periods, and formats, making large-scale integration and analysis technically complex. This project applies scalable data engineering and analytics using Apache Spark to integrate and analyse crime data across multiple UK police force areas.
 
-## 📌 Project Objective
+## 📁 Project Objective
 The objective was to demonstrate scalable data processing and structured insight generation using real-world public sector data. 
 
 ## 📌 Project Overview
